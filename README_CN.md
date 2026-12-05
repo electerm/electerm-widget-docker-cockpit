@@ -1,6 +1,6 @@
 # Docker Cockpit — electerm 自定义 widget（自带界面）
 
-[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
+[English](README.md) | 中文
 
 把本机 docker 容器的状态摊在设置面板里：启停、重启、看日志、复制 exec 命令。
 
