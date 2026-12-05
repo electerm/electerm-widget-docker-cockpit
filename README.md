@@ -1,6 +1,6 @@
 # Docker Cockpit — an electerm widget with its own UI
 
-English | [中文](README_CN.md)
+English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
 
 Your local containers in the settings panel: state, ports, logs, start/stop/restart, and a ready-to-paste `docker exec`.
 
